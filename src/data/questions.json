@@ -1,0 +1,1476 @@
+[
+  {
+    "id": 1,
+    "department": "Producer",
+    "code": "PD1",
+    "questionText": "Communications: Deliver regular communications to cast and crew outlining sustainability goals, initiatives, and expected practices.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 2,
+    "department": "Producer",
+    "code": "PD2",
+    "questionText": "Senior Personnel: Assign a senior production leader (Line Producer, UPM, or Production Supervisor) responsibility for overall sustainability oversight.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 3,
+    "department": "Producer",
+    "code": "PD3",
+    "questionText": "Sustainability Budget: Include a sustainability uplift in departmental budgets (i.e. budget for cleantech, more environmentally friendly fuels or testing new sustainable materials).",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 4,
+    "department": "Producer",
+    "code": "PD4",
+    "questionText": "Hiring Local Crew: Avoid additional travel and accommodations by hiring local crew (applicable when filming at an overnight location). What percentage of overall crew were local?",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 5,
+    "department": "Producer",
+    "code": "PD5",
+    "questionText": "Carbon Emissions: Report the production's carbon emissions using an accepted carbon calculator (e.g. PEAR or albert carbon calculator).",
+    "basePoints": 3.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 6,
+    "department": "Producer",
+    "code": "PD6",
+    "questionText": "On Screen: Work with key creatives and art department personnel to incorporate sustainable behaviors or messaging on screen and avoid negative environmental depictions, with additional credit for verified inclusion. ",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 7,
+    "department": "Producer",
+    "code": "PD7",
+    "questionText": "Script: Encourage writers to incorporate dialogue or action that portrays or advocates for environmental responsibility, with additional credit for verified inclusion in the script.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 8,
+    "department": "Producer",
+    "code": "PD8",
+    "questionText": "[Innovation] Climate Storytelling: Integrate major climate-conscious story elements or plotlines into the narrative.",
+    "basePoints": 0,
+    "innovationPoints": 2.0,
+    "requirementText": "If yes, briefly describe the storyline, including episode and/or scene numbers."
+  },
+  {
+    "id": 9,
+    "department": "Producer",
+    "code": "PD9",
+    "questionText": "Facilities: Prioritize studios and production facilities with documented sustainability features. Document the sustainable features (e.g. LED lighting units, EV chargers, and energy-efficient equipment such as HVAC systems). ",
+    "basePoints": 3.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide a list of the sustainable features."
+  },
+  {
+    "id": 10,
+    "department": "Producer",
+    "code": "PD10",
+    "questionText": "Volunteering: Facilitate cast or crew participation in community give-back projects or volunteering activities, excluding leftover meal or material donations.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, explain the program."
+  },
+  {
+    "id": 11,
+    "department": "Sustainability",
+    "code": "SUST1",
+    "questionText": "Sustainability Personnel: Identify or hire a point person or eco-team responsible for implementing and tracking sustainability actions (memo creation and distribution, completion of sustainability tools, holding sustainability meetings, etc.). Sustainability staff or team must be identified during pre-production. ",
+    "basePoints": 3.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 12,
+    "department": "Sustainability",
+    "code": "SUST2",
+    "questionText": "Commitment from Leadership: Obtain a signed Sustainability Commitment from the Producer, Line Producer, or equivalent and communicate the commitment and sustainability goals to cast and crew.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 13,
+    "department": "Sustainability",
+    "code": "SUST3",
+    "questionText": "Sharing Insights with Other Productions: Share insights from sustainability actions with other productions by developing written case studies or video content documenting sustainability practices and/or technologies.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 14,
+    "department": "Sustainability",
+    "code": "SUST4",
+    "questionText": "Power Planning Meeting: Hold power planning meeting(s) during prep to assess power needs across the entire production and identify potential clean power solutions. Ensure Transportation, Electrical, Locations, Special Effects, and other relevant departments are represented.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 15,
+    "department": "Sustainability",
+    "code": "SUST5a",
+    "questionText": "Prioritize and utilize grid power where available.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 16,
+    "department": "Sustainability",
+    "code": "SUST5b",
+    "questionText": "Deploy clean mobile power solutions such as battery energy systems, hybrid electric generators, and/or solar trailers.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 17,
+    "department": "Sustainability",
+    "code": "SUST5c",
+    "questionText": "Fueling generators with renewable diesel/HVO.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 18,
+    "department": "Sustainability",
+    "code": "SUST5d",
+    "questionText": "Right-size and/or eliminate generators.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 19,
+    "department": "Sustainability",
+    "code": "SUST6",
+    "questionText": "[Innovation] Green Hydrogen Power Units: Explore and implement hydrogen power units using green hydrogen for on-set power. ",
+    "basePoints": 0,
+    "innovationPoints": 3.0,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 20,
+    "department": "Sustainability",
+    "code": "SUST7",
+    "questionText": "Telematics: Deploy remote monitoring and telematics for all generator rentals and actively use the data to right-size generators.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 21,
+    "department": "Sustainability",
+    "code": "SUST8",
+    "questionText": "Cast Feedback: Collect feedback from cast on sustainable production initiatives.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, briefly describe the storyline, including episode and/or scene numbers."
+  },
+  {
+    "id": 22,
+    "department": "Sustainability",
+    "code": "SUST9",
+    "questionText": "Crew Feedback: Collect feedback from crew on sustainable production initiatives.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide a list of the sustainable features."
+  },
+  {
+    "id": 23,
+    "department": "Sustainability",
+    "code": "SUST10",
+    "questionText": "Community Giveback: Sponsor a community give-back or impact program.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, explain the program."
+  },
+  {
+    "id": 24,
+    "department": "Sustainability",
+    "code": "SUST11",
+    "questionText": "[Innovation] Legacy Projects: Deliver a legacy project that creates long-term positive impact on the environment, community, or entertainment industry by leaving behind sustainable infrastructure for future use.",
+    "basePoints": 0,
+    "innovationPoints": 2.0,
+    "requirementText": "Record name and title."
+  },
+  {
+    "id": 25,
+    "department": "Accounting",
+    "code": "ACC1",
+    "questionText": "Data Collection: Enter required data into the designated accounting program to track the production\u2019s environmental footprint, including fuel, utilities, travel, accommodation, water, and waste.",
+    "basePoints": 3.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 26,
+    "department": "Accounting",
+    "code": "ACC2",
+    "questionText": "Paperless Department: Eliminate unnecessary printing by defaulting to digital processes for POs and all other production documentation.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 27,
+    "department": "Art",
+    "code": "ART1",
+    "questionText": "Design for Reuse: Plan for the end-of-life and reuse of materials during the design process, and confirm Production Designer involvement in reuse planning.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 28,
+    "department": "Art",
+    "code": "Art2",
+    "questionText": "Sourcing Reused Material: Source reused or salvaged materials in place of new materials wherever feasible. (e.g. salvaging lumber)",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 29,
+    "department": "Art",
+    "code": "Art3",
+    "questionText": "Construction & Design Materials: Choose construction and design materials that are made from recycled or environmentally preferred content. This includes avoiding the use of foam or PVC and choosing alternatives such as cardboard wall skins.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 30,
+    "department": "Art",
+    "code": "ART4",
+    "questionText": "Coordination for Reuse: Coordinate with the Construction department to maximize material reuse during production and plan for reuse at strike.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 31,
+    "department": "Art",
+    "code": "ART5",
+    "questionText": "Printed Plans: Default to digital plans and operate an opt-in policy for printed plans. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 32,
+    "department": "Assistant Directors",
+    "code": "AD1",
+    "questionText": "Communications: eliver sustainability announcements during key meetings (e.g., pre-call, planning, safety, and production meetings) to communicate sustainability goals and initiatives.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 33,
+    "department": "Assistant Directors",
+    "code": "ad2",
+    "questionText": "Call Sheets: Include sustainability tips on every call sheet (e.g., reminders to bring reusable water bottles).",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 34,
+    "department": "Camera",
+    "code": "CAM1",
+    "questionText": "LED: Coordinate with Director of Photography to use LED and other energy-efficient lighting solutions on set.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 35,
+    "department": "Camera",
+    "code": "CAM2",
+    "questionText": "Digital: Shoot digitally instead of on film. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 36,
+    "department": "Camera",
+    "code": "CAM3",
+    "questionText": "Batteries: Prioritize the use of rechargeable batteries over single-use whenever possible. What percentage of batteries were rechargeable? ",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 37,
+    "department": "Catering",
+    "code": "CAT1",
+    "questionText": "Reusable Serviceware: Eliminate single-use options by providing reusable utensils, cups, plates, and takeaway containers for food and drinks. What percentage of serviceware was reusable? (Average should be established based on daily plate vs disposable count). ",
+    "basePoints": 4.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 38,
+    "department": "Catering",
+    "code": "CAT2",
+    "questionText": "Compostable Serviceware: If single-use option must be used, use compostable utensils, cups, plates and takeaway containers for food and drinks. Compostables must be fiber-based or materials accepted by the compost vendor. Select N/A if single-use serviceware was not used. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 39,
+    "department": "Catering",
+    "code": "CAT3",
+    "questionText": "Drinking Water: Eliminate single-use plastic water bottles by providing alternatives (i.e. aluminum canned water and water refill stations). To what extent were single-use plastic water bottles eliminated?",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 40,
+    "department": "Catering",
+    "code": "CAT4",
+    "questionText": "Waste Streams: Participate in the production's three-stream waste setup (landfill, recycling, composting) for all catering and prep areas.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 41,
+    "department": "Catering",
+    "code": "CAT5",
+    "questionText": "Red Meat Reduction: Reduce red meat in catering menus across the production and document the weekly reduction achieved. (Red meat includes beef,  pork and lamb, but not chicken and turkey). How much red meat was eliminated weekly? ",
+    "basePoints": 4.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 42,
+    "department": "Catering",
+    "code": "CAT6",
+    "questionText": "Vegetarian & Vegan: Provide vegetarian or vegan food options in every service.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 43,
+    "department": "Catering",
+    "code": "CAT7",
+    "questionText": "Seafood: Avoid sourcing \u201cRed List\u201d seafood. Refer to  the Seafood Watch or Greenpeace to learn about seafood to avoid. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 44,
+    "department": "Catering",
+    "code": "CAT8",
+    "questionText": "Meal Tracking: Track the daily amount of vegetarian, fish, poultry and red meat meals served and consumed. ",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, briefly describe the storyline, including episode and/or scene numbers."
+  },
+  {
+    "id": 45,
+    "department": "Catering",
+    "code": "CAT9",
+    "questionText": "Headcount: Use a pre-order system to capture an accurate headcount in advance and minimize food waste.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide a list of the sustainable features."
+  },
+  {
+    "id": 46,
+    "department": "Catering",
+    "code": "CAT10",
+    "questionText": "Meal Adjustment: Continuously adjust food order quantities in real time as headcount updates become available.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, explain the program."
+  },
+  {
+    "id": 47,
+    "department": "Catering",
+    "code": "CAT11",
+    "questionText": "Reducing Food Waste: Minimize food waste through the following practices by sharing leftover meals with crews on-site or donating excess meals with charities. Select N/A if no food waste was generated. ",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Record name and title."
+  },
+  {
+    "id": 48,
+    "department": "Catering",
+    "code": "CAT12",
+    "questionText": "Polystyrene: Eliminate the use of #6 polystyrene plastic products, including Styrofoam.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Signed Commitment letter."
+  },
+  {
+    "id": 49,
+    "department": "Catering",
+    "code": "CAT13",
+    "questionText": "Sustainable Choice Setup: Arrange food service to encourage sustainable choices (e.g., placing vegetarian dishes before meat options).",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Submit the case study or video clip."
+  },
+  {
+    "id": 50,
+    "department": "Catering",
+    "code": "CAT14",
+    "questionText": "Sustainable Menu: Select menu items that are locally grown and in season.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide attendee list and summary of discussions."
+  },
+  {
+    "id": 51,
+    "department": "Catering",
+    "code": "CAT15",
+    "questionText": "Meal Impact: Display carbon impact indicators (e.g., high, medium, low) for main meals on menu boards or through digital apps.",
+    "basePoints": 2.0,
+    "innovationPoints": null
+  },
+  {
+    "id": 52,
+    "department": "Construction",
+    "code": "CONS1",
+    "questionText": "Set Materials: Use set materials that are reused, repurposed or made of recycled content. What proportion of set materials met this standard? ",
+    "basePoints": 3.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 53,
+    "department": "Construction",
+    "code": "CONS2",
+    "questionText": "Plywood: Ensure that plywood used on production is FSC certified, NGBS green certified, or a vetted responsible alternative. What percentage of plywood met this standard? ",
+    "basePoints": 3.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 54,
+    "department": "Construction",
+    "code": "CONS3",
+    "questionText": "Lumber: Use sustainably sourced lumber, including FSC- or PEFC-certified wood or reclaimed wood.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 55,
+    "department": "Construction",
+    "code": "CONS4",
+    "questionText": "Wood Alternatives: Coordinate with Grip to use alternatives to wood for structural support, such as steel scaffolding or shipping containers.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 56,
+    "department": "Construction",
+    "code": "CONS5",
+    "questionText": "Foam: Avoid polystyrene and other foam materials in set construction. If polystyrene is used, separate clean and contaminated material to maximize recyclability.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 57,
+    "department": "Construction",
+    "code": "CONS6",
+    "questionText": "Clean Mobile Power (Construction): Reduce reliance on diesel generators for set construction by sourcing power from clean mobile power solutions. What proportion of power was sourced from clean mobile power?",
+    "basePoints": 3.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 58,
+    "department": "Construction",
+    "code": "CONS7",
+    "questionText": "Planning: During prep, coordinate with Art Departments to plan for materials to be reused, rehomed or properly recycled (e.g. using modular approach to allow for easy removal of recognizable IP). What percentage of set material met this standard? ",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 59,
+    "department": "Construction",
+    "code": "CONS8",
+    "questionText": "Donation & Reuse: Donate or pass on sets and materials that cannot be reused in production to local nonprofits (e.g., charities or schools) or other productions. What percentage of overall sets/material was donated?",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, briefly describe the storyline, including episode and/or scene numbers."
+  },
+  {
+    "id": 60,
+    "department": "Construction",
+    "code": "CONS9",
+    "questionText": "Recycling: Properly recycle construction waste. What percentage of construction waste met this standard?",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide a list of the sustainable features."
+  },
+  {
+    "id": 61,
+    "department": "Construction",
+    "code": "CONS10",
+    "questionText": "Leftover Paint: Reuse leftover paint where possible (e.g., as primer, stage flooring, or donation). Otherwise, dispose of paint properly according to type (oil-based or latex).",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, explain the program."
+  },
+  {
+    "id": 62,
+    "department": "Costume",
+    "code": "COST1",
+    "questionText": "Secondhand/Rentals: Avoid purchasing new costumes by using second-hand or renting them. What percentage of costumes met this standard?",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 63,
+    "department": "Costume",
+    "code": "COST2",
+    "questionText": "Sustainable Costumes: Source costumes and materials from suppliers that prioritize sustainability and environmental and ethical practices.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 64,
+    "department": "Costume",
+    "code": "COST3",
+    "questionText": "Animal Products: Avoid using newly produced animal products, including leather and fur.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 65,
+    "department": "Costume",
+    "code": "COST4",
+    "questionText": "Reusable Supplies: Use reusable wardrobe supplies instead of single-use items (e.g., shopping bags, garment bags, clothing hangers).",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 66,
+    "department": "Costume",
+    "code": "COST5",
+    "questionText": "Wardrobe Donations: Donate surplus wardrobe items, materials, and supplies to costume houses, local charitable organizations, or schools at the end of production.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 67,
+    "department": "Costume",
+    "code": "COST6",
+    "questionText": "Recycling Scrap Fabrics: Recycle scrap fabrics through local textile recycling programs. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 68,
+    "department": "Craft Services",
+    "code": "CRAFT1",
+    "questionText": "Compostable Serviceware: Eliminate single-use plastics on location and on film stages by providing compostable utensils, cups, plates and takeaway containers for food and drinks. Compostables must be fiber-based or materials accepted by the compost vendor. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 69,
+    "department": "Craft Services",
+    "code": "CRAFT2",
+    "questionText": "Drinking Water: Eliminate single-use plastic water bottles by providing alternatives (i.e. aluminum canned water and water refill stations). To what extent were single-use plastic water bottles eliminated?",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 70,
+    "department": "Craft Services",
+    "code": "CRAFT3",
+    "questionText": "Waste Streams: Participate in three-stream waste setup (trash, recycling, composting).",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 71,
+    "department": "Craft Services",
+    "code": "CRAFT4",
+    "questionText": "Red Meat Reduction: Create menu to support red meat reduction in craft offering. (Red meat includes beef,  pork and lamb, but not chicken and turkey). How much red meat was eliminated weekly? ",
+    "basePoints": 4.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 72,
+    "department": "Craft Services",
+    "code": "CRAFT5",
+    "questionText": "Vegetarian & Vegan: Provide vegetarian and vegan food options in every service.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 73,
+    "department": "Craft Services",
+    "code": "CAT7",
+    "questionText": "Seafood: Avoid sourcing \u201cRed List\u201d seafood. Refer to  the Seafood Watch or Greenpeace to learn about seafood to avoid. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 74,
+    "department": "Craft Services",
+    "code": "CRAFT7",
+    "questionText": "Coffee: Source and serve coffee from environmentally preferable suppliers.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 75,
+    "department": "Craft Services",
+    "code": "CRAFT8",
+    "questionText": "Coffee Pods: Eliminate single use coffee \"pods\" and use reusable filters.\n",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, briefly describe the storyline, including episode and/or scene numbers."
+  },
+  {
+    "id": 76,
+    "department": "Craft Services",
+    "code": "CRAFT9",
+    "questionText": "Reducing Food Waste: Reduce food waste by reusing cooked ingredients in future meals, sharing leftover meals with on-site crews, and donating excess food to charities where permitted.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide a list of the sustainable features."
+  },
+  {
+    "id": 77,
+    "department": "Craft Services",
+    "code": "CRAFT10",
+    "questionText": "Polystyrene: Eliminate the use of #6 polystyrene plastic products, including Styrofoam.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, explain the program."
+  },
+  {
+    "id": 78,
+    "department": "Craft Services",
+    "code": "CRAFT11",
+    "questionText": "Reusables: Encourage crew to use their own reusable water bottles, mugs and food containers.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Record name and title."
+  },
+  {
+    "id": 79,
+    "department": "Craft Services",
+    "code": "CRAFT12",
+    "questionText": "Sustainable Menu: Select menu items that are locally grown and in season.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Signed Commitment letter."
+  },
+  {
+    "id": 80,
+    "department": "Electric",
+    "code": "ELE1",
+    "questionText": "LED: Use LED and other energy efficient set lighting. ",
+    "basePoints": 3.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 81,
+    "department": "Electric",
+    "code": "ELE2a",
+    "questionText": "Location Power: Power on-location shoots primarily with clean power sources. What percentage of total shoot days were powered primarily by clean power instead of diesel generators (>50% of total power demand per shoot day)?",
+    "basePoints": 4.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 82,
+    "department": "Electric",
+    "code": "ELE2b",
+    "questionText": "Stage & Backlot Power: For stage and backlot shoots that cannot be fully powered by grid power, power shoots primarily with clean power sources. What percentage of total shoot days were powered primarily by clean power instead of diesel generators (>50% of total power demand per shoot day)?",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 83,
+    "department": "Electric",
+    "code": "ELE3",
+    "questionText": "Power Documentation: Complete the clean power inventory table by listing the names and model of the clean power used across all departments. ",
+    "basePoints": 4.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 84,
+    "department": "Electric",
+    "code": "ELE4",
+    "questionText": "Rigging Power: Use clean power when the rigging gaffer team is setting up lighting and power distribution system. ",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 85,
+    "department": "Electric",
+    "code": "ELE5",
+    "questionText": "Lighting Plan: Right-size lighting power requirements through deliberate lighting design, equipment selection, and load planning.",
+    "basePoints": 3.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 86,
+    "department": "Electric",
+    "code": "ELE6",
+    "questionText": "Turning Off: Dim or shut off non-essential lights between takes and whenever lighting is not in use.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 87,
+    "department": "Electric",
+    "code": "ELE7",
+    "questionText": "Battery Recycling: Recycle used batteries in accordance with safe handling and disposal procedures.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 88,
+    "department": "Greens",
+    "code": "GRE1",
+    "questionText": "Live Plants: Prioritize the use of live plants over synthetic alternatives when sourcing plants for production.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 89,
+    "department": "Greens",
+    "code": "GRE2",
+    "questionText": "Synthetic Plants: Source secondhand synthetic plants wherever feasible and donate them for reuse when no longer needed.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 90,
+    "department": "Greens",
+    "code": "GRE3",
+    "questionText": "New Greens: When purchasing new plants, select organically grown, pesticide-free options, and use organic mulch and soils.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 91,
+    "department": "Greens",
+    "code": "GRE4",
+    "questionText": "Non-Native Species: Avoid the permanent introduction of non-native species into shoot areas.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 92,
+    "department": "Greens",
+    "code": "GRE5",
+    "questionText": "Green Waste: Separate green waste to be composted on-site or by a composting vendor. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 93,
+    "department": "Greens",
+    "code": "GRE6",
+    "questionText": "Donations: Donate live or synthetic plants to local charitable organizations or schools for reuse at the end of production.\n",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 94,
+    "department": "Greens",
+    "code": "GRE7",
+    "questionText": "Peat-Free Policy: Implement a peat-free policy for all plant sourcing and landscaping on the production.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 95,
+    "department": "Hair & Makeup",
+    "code": "HMU1",
+    "questionText": "Sustainable Products: Use non-toxic, organic, and  natural makeup, hair, and skincare products where feasible. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 96,
+    "department": "Hair & Makeup",
+    "code": "HMU2",
+    "questionText": "Wax: Prioritize natural plant-based oils and products such as bee or plant waxes, over petroleum based waxes.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 97,
+    "department": "Hair & Makeup",
+    "code": "HMU3",
+    "questionText": "Prosthetics: When prosthetics are used, select non-toxic and organic materials and adhesives wherever feasible.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 98,
+    "department": "Hair & Makeup",
+    "code": "HMU4",
+    "questionText": "Waste Stream: Coordinate with Production to establish appropriate recycling streams for single-use cosmetic packaging and product containers.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 99,
+    "department": "Locations",
+    "code": "LOC1",
+    "questionText": "Public Transportation: Provide public transportation information whenever travel is required. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 100,
+    "department": "Locations",
+    "code": "LOC2",
+    "questionText": "Turning Off: mplement an end-of-day shutdown plan to turn off all non-essential equipment, including heaters, air conditioners, generators, and lights.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 101,
+    "department": "Locations",
+    "code": "LOC3",
+    "questionText": "Holding Tents: Implement measures to ensure that marquee tents (or holding tents) are energy efficient (e.g. solid walls, insulation, thermostats, motion sensors, or remote monitoring).",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 102,
+    "department": "Locations",
+    "code": "LOC4",
+    "questionText": "Exploring Grid Connections: Evaluate grid connection opportunities at every shoot location during scouting and communicate options to relevant Heads of Department.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 103,
+    "department": "Locations",
+    "code": "LOC5",
+    "questionText": "Using Grid Connections: Connect to the grid whenever possible and maximize grid power across all shoot locations. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 104,
+    "department": "Locations",
+    "code": "LOC6",
+    "questionText": "Installing Grid Tie-Ins: Where grid access is not readily available, explore and install temporary or permanent grid tie-in connections where feasible.",
+    "basePoints": 3.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 105,
+    "department": "Locations",
+    "code": "LOC7",
+    "questionText": "Diversion Report: Obtain waste diversion reports from waste haulers to track the production\u2019s recycling and diversion rates.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 106,
+    "department": "Locations",
+    "code": "LOC8",
+    "questionText": "Waste Stream: Establish a three-stream waste system (landfill, recycling, composting) with appropriate haulers to ensure sustainable waste disposal across the production.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, briefly describe the storyline, including episode and/or scene numbers."
+  },
+  {
+    "id": 107,
+    "department": "Locations",
+    "code": "LOC9",
+    "questionText": "Signage and Layout Boards: Use recycled or recyclable materials to create signage and layout boards. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide a list of the sustainable features."
+  },
+  {
+    "id": 108,
+    "department": "Locations",
+    "code": "LOC10",
+    "questionText": "Preservation of Sensitive Sites: Protect sensitive sites by ensuring existing ecosystems are not damaged or disturbed during production activities.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, explain the program."
+  },
+  {
+    "id": 109,
+    "department": "Locations",
+    "code": "LOC11",
+    "questionText": "[Innovation] VR Technology: Use VR technologies for virtual stages, location scouting, or planning during prep.",
+    "basePoints": 0,
+    "innovationPoints": 3.0,
+    "requirementText": "Record name and title."
+  },
+  {
+    "id": 110,
+    "department": "Production Office",
+    "code": "PO1",
+    "questionText": "Paper Opt-in: Default to digital distribution of production documents and implement an opt-in policy for printed copies. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 111,
+    "department": "Production Office",
+    "code": "PO2",
+    "questionText": "Color Paper: Use color copy paper with a minimum of 30% recycled content.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 112,
+    "department": "Production Office",
+    "code": "PO3",
+    "questionText": "White Paper: Use 100% recycled white copy paper.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 113,
+    "department": "Production Office",
+    "code": "PO4",
+    "questionText": "Bicycles: Provide or facilitate crew bicycle access for on-site use and promote required safety gear.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 114,
+    "department": "Production Office",
+    "code": "PO5",
+    "questionText": "Reusables: Use reusable crates and shopping bags for office and production purchases.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 115,
+    "department": "Production Office",
+    "code": "PO6",
+    "questionText": "Crew Gifts: Offer crew the option to donate the value of gifts to charity or provide environmentally preferable alternatives (e.g., certified organic or sustainable merchandise).",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 116,
+    "department": "Production Office",
+    "code": "PO7",
+    "questionText": "Turning Off: Create and distribute end-of-day shutdown guidance for all crew to turn off lights and equipment.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 117,
+    "department": "Production Office",
+    "code": "PO8",
+    "questionText": "Sustainability Messaging: Display visible sustainability reminders throughout offices and workspaces to encourage sustainable behavior, such as reducing waste, reusing materials, and recycling.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, briefly describe the storyline, including episode and/or scene numbers."
+  },
+  {
+    "id": 118,
+    "department": "Production Office",
+    "code": "PO9",
+    "questionText": "Paperless Software: Use paperless software solutions for digital distribution, start packets and other documents.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide a list of the sustainable features."
+  },
+  {
+    "id": 119,
+    "department": "Production Office",
+    "code": "PO10",
+    "questionText": "Diversion Report: Obtain waste diversion reports from waste haulers to track recycling and diversion rates for the Production Office.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, explain the program."
+  },
+  {
+    "id": 120,
+    "department": "Production Office",
+    "code": "PO11",
+    "questionText": "Recycling: Establish clearly labeled waste streams and provide guidance to ensure proper diversion of materials from landfill, including recycling, composting, and e-waste.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Record name and title."
+  },
+  {
+    "id": 121,
+    "department": "Production Office",
+    "code": "PO12",
+    "questionText": "Reuse: Support continuous reuse of office items by sourcing secondhand materials and passing unused items to other productions or charitable organizations.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Signed Commitment letter."
+  },
+  {
+    "id": 122,
+    "department": "Production Office",
+    "code": "PO13",
+    "questionText": "Travel: Reduce air travel by encouraging alternatives such as train or bus travel and using video conferencing to replace in-person meetings where feasible.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Submit the case study or video clip."
+  },
+  {
+    "id": 123,
+    "department": "Production Office",
+    "code": "PO14",
+    "questionText": "Housing: Select hotels with clearly defined and implemented environmental programs (e.g., reduced towel changes, water-saving measures) and encourage cast and crew participation.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide attendee list and summary of discussions."
+  },
+  {
+    "id": 124,
+    "department": "Props",
+    "code": "PPS1",
+    "questionText": "Secondhand/Rentals: Prioritize renting items from prop houses or sourcing secondhand items/materials to avoid the purchase of new products. What percentage of items were purchased second-hand or rented?",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 125,
+    "department": "Props",
+    "code": "PPS2",
+    "questionText": "Sustainable Products: When purchasing new items or arranging product placements, prioritize sustainably made products and environmentally responsible brands.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 126,
+    "department": "Props",
+    "code": "PPS3",
+    "questionText": "Buy-Back: Arrange buy-back agreements with vendors for purchased items to enable reuse or resale after production.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 127,
+    "department": "Props",
+    "code": "PPS4",
+    "questionText": "Donations: Donate items, materials, or properly stored food to other productions or local charities, organizations, or schools at the end of production.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 128,
+    "department": "Props",
+    "code": "PPS5",
+    "questionText": "EVs on Screen: When renting vehicles for on-screen use, select electric or hybrid models. ",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 129,
+    "department": "Props",
+    "code": "PPS6",
+    "questionText": "On Screen: Feature sustainable products or brands on-screen.",
+    "basePoints": 3.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 130,
+    "department": "Set Decoration",
+    "code": "SD1",
+    "questionText": "Secondhand/Rentals: Prioritize renting items or sourcing secondhand items/materials to avoid purchasing new products. What percentage of items were purchased second-hand or rented?",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 131,
+    "department": "Set Decoration",
+    "code": "SD2",
+    "questionText": "Sustainable Products: When purchasing new items or arranging product placements, prioritize sustainably made products and environmentally responsible brands.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 132,
+    "department": "Set Decoration",
+    "code": "SD3",
+    "questionText": "Buy-Back: Arrange buy-back agreements with vendors for purchased items to enable reuse or resale after production.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 133,
+    "department": "Set Decoration",
+    "code": "SD4",
+    "questionText": "Donations: Donate items, materials, or properly stored food to other productions or local charities, organizations, or schools at the end of production.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 134,
+    "department": "Set Decoration",
+    "code": "SD5",
+    "questionText": "EVs on Screen: When renting vehicles for on-screen use, select electric or hybrid models. ",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 135,
+    "department": "Set Decoration",
+    "code": "SD6",
+    "questionText": "On Screen: Show sustainable products or brands on-screen, such as recycling bins or environmental themed graphics.",
+    "basePoints": 3.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 136,
+    "department": "Special Effects",
+    "code": "SFX1",
+    "questionText": "Clean Mobile Power for SFX:  Reduce reliance on diesel generators for special effects by using clean mobile power sources. What proportion of power was sourced from clean mobile power?",
+    "basePoints": 3.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 137,
+    "department": "Special Effects",
+    "code": "SFX2",
+    "questionText": "Wind & Rain Effects: Coordinate with the Locations team, and consult an ecologist where required, before deploying wind or rain effects to avoid damage to sensitive or protected areas.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 138,
+    "department": "Special Effects",
+    "code": "SFX3",
+    "questionText": "Fire Effects: Use propane-based systems instead of liquid fuel for fire effects.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 139,
+    "department": "Special Effects",
+    "code": "SFX4",
+    "questionText": "Smoke Fluids for Indoor Shoots: Use 100% water-based smoke fluids for all indoor shoots.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 140,
+    "department": "Special Effects",
+    "code": "SFX5",
+    "questionText": "Smoke Fluids for Outdoor Shoots: Use a minimum of 50% water-based smoke fluids for outdoor shoots.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 141,
+    "department": "Special Effects",
+    "code": "SFX6",
+    "questionText": "Snow Effects: Use biodegradable snow products for all snow effects.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 142,
+    "department": "Special Effects",
+    "code": "SFX7",
+    "questionText": "Dust Effects: Avoid the use of dust effects.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 143,
+    "department": "Sound",
+    "code": "SOUND1",
+    "questionText": "Headsets: Use rechargeable batteries in headsets and comteks. Achieve use in more than 50% of headsets and comteks for full credit.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 144,
+    "department": "Sound",
+    "code": "SOUND2",
+    "questionText": "Microphone Transmitters: Use rechargeable batteries in microphone transmitters. Achieve use in more than 50% of transmitters for full credit.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 145,
+    "department": "Sound",
+    "code": "SOUND3",
+    "questionText": "Battery Recycling: Properly sort and recycle used batteries in accordance with approved handling and recycling procedures.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 146,
+    "department": "Transportation",
+    "code": "TRANS1",
+    "questionText": "Clean Power for Base Camp: Reduce the use of diesel generators at base camp by using clean power such as grid power, battery systems, hybrid units, and green hydrogen power.\n\nFor base camp, what percentage of total shoot days were powered primarily by clean power instead of diesel generators (> 50% clean power per shoot day)?",
+    "basePoints": 5.0,
+    "innovationPoints": null,
+    "requirementText": "Is yes, provide an example"
+  },
+  {
+    "id": 147,
+    "department": "Transportation",
+    "code": "TRANS2",
+    "questionText": "Parallel Energy: Capture and redistribute excess solar energy at base camp by using solar-battery storage system (e.g. solar ring).  Select N/A if no trailers were used. ",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Name, title"
+  },
+  {
+    "id": 148,
+    "department": "Transportation",
+    "code": "TRANS3",
+    "questionText": "Clean Mobile Power for Work Trucks: Reduce the use of small-sized generators for work trucks by replacing them with clean mobile batteries. What proportion of work trucks was powered by clean mobile power?  ",
+    "basePoints": 3.0,
+    "innovationPoints": null,
+    "requirementText": "Ledger"
+  },
+  {
+    "id": 149,
+    "department": "Transportation",
+    "code": "TRANS4",
+    "questionText": "Clean Power Documentation: Complete the clean power inventory table by listing the names and model of the clean power used across all departments. ",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Estimate and report the percentage of sustainable purchases."
+  },
+  {
+    "id": 150,
+    "department": "Transportation",
+    "code": "TRANS5a",
+    "questionText": "Passenger Vehicles: What percentage of the production's passenger vehicles meet this standard?",
+    "basePoints": 4.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 151,
+    "department": "Transportation",
+    "code": "TRANS5b",
+    "questionText": "Vans and Shuttle Buses: What percentage of vans and shuttle buses used on production meet this standard?",
+    "basePoints": 4.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 152,
+    "department": "Transportation",
+    "code": "TRANS5c",
+    "questionText": "[Innovation] Medium-Duty Trucks: What percentage of medium-duty trucks on production meet this standard? ",
+    "basePoints": 0,
+    "innovationPoints": 3.0,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 153,
+    "department": "Transportation",
+    "code": "TRANS5d",
+    "questionText": "[Innovation] Heavy-Duty Trucks: What percentage of heavy-duty trucks on production meet this standard?  ",
+    "basePoints": 0,
+    "innovationPoints": 3.0,
+    "requirementText": "If yes, provide the carbon accounting report."
+  },
+  {
+    "id": 154,
+    "department": "Transportation",
+    "code": "TRANS6",
+    "questionText": "Vehicle Documentation: Develop a full inventory of production vehicles by completing the Transportation table in the Inventory tab. ",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 155,
+    "department": "Transportation",
+    "code": "TRANS7",
+    "questionText": "EV Charging: Develop and implement a charging plan for electric vehicles and trucks at all shoot locations.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, specify episode and/or scene number"
+  },
+  {
+    "id": 156,
+    "department": "Transportation",
+    "code": "TRANS8",
+    "questionText": "Renewable Diesel: When diesel-powered trucks and equipment are used, prioritize renewable diesel/HVO instead of regular diesel. What percentage of the trucks were fueled by renewable diesel? ",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, briefly describe the storyline, including episode and/or scene numbers."
+  },
+  {
+    "id": 157,
+    "department": "Transportation",
+    "code": "TRANS9",
+    "questionText": "[Innovation] Temporary Fuel Tank: Install temporary fuel tanks where needed to increase the use of renewable diesel or other sustainable fuels.",
+    "basePoints": 0,
+    "innovationPoints": 1.0,
+    "requirementText": "If yes, provide a list of the sustainable features."
+  },
+  {
+    "id": 158,
+    "department": "Transportation",
+    "code": "TRANS10",
+    "questionText": "Solar Trailers: Use solar-powered or hybrid-powered trailers. What percentage the trailers were solar or hybrid powered instead of being powered by generators?",
+    "basePoints": 4.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, explain the program."
+  },
+  {
+    "id": 159,
+    "department": "Transportation",
+    "code": "TRANS11",
+    "questionText": "Trailer Efficiency: Improve trailer efficiency through shared trailers or multi-occupancy configurations (e.g., 2-ways or 3-ways), subject to talent and contractual constraints.",
+    "basePoints": 2.0,
+    "innovationPoints": null,
+    "requirementText": "Record name and title."
+  },
+  {
+    "id": 160,
+    "department": "Transportation",
+    "code": "TRANS12",
+    "questionText": "Trailer Data Tracking: Use operational data and monitoring systems to optimize trailer power usage and track energy and fuel savings.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Signed Commitment letter."
+  },
+  {
+    "id": 161,
+    "department": "Transportation",
+    "code": "TRANS13",
+    "questionText": "Shuttle Service: Provide shuttle service to facilitate public transport use. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "Submit the case study or video clip."
+  },
+  {
+    "id": 162,
+    "department": "Transportation",
+    "code": "TRANS14",
+    "questionText": "Crew Carpooling: Encourage crew to car share where possible. ",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, provide attendee list and summary of discussions."
+  },
+  {
+    "id": 163,
+    "department": "Transportation",
+    "code": "TRANS15",
+    "questionText": "Cast Carpooling: Provide cast with opportunities to carpool or rideshare, subject to contractual limitations.",
+    "basePoints": 1.0,
+    "innovationPoints": null
+  },
+  {
+    "id": 164,
+    "department": "Transportation",
+    "code": "TRANS16",
+    "questionText": "Route Plans: Develop route plans and coordinate across departments to maximize trip efficiency and reduce fuel use.",
+    "basePoints": 1.0,
+    "innovationPoints": null,
+    "requirementText": "If yes, describe how this was achieved."
+  }
+]
